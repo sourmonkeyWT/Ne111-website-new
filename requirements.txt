@@ -1,0 +1,9 @@
+# Requirements for the Streamlit distribution graphing tool
+# Use `pip install -r requirements.txt` to install.
+# These are conservative minimum versions; adjust/pin exact versions with `pip freeze` if desired.
+streamlit>=1.20.0
+pandas>=1.5.0
+numpy>=1.23.0
+scipy>=1.9.0
+matplotlib>=3.5.0
+# Optional: if you use a linter or formatting tools in CI, add them here (flake8, black, isort, etc.)
